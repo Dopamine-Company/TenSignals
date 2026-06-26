@@ -1,0 +1,36 @@
+// TEN SIGNALS — 프로토(Phase 0) 단어 리스트
+// 선정 기준: 이모지/신호로 "표현 가능한" 구체 명사 위주.
+//   추상어(행복/정의/자유 등)는 신호 표현이 거의 불가능 → 프로토에서 제외.
+// difficulty: Easy(그림이 바로 그려짐) / Normal(한 다리 건너) / Hard(조합·은유 필요)
+// allowed: 허용 정답(유사답·표기변형). 서버 자동 채점 시 이 배열과 대조.
+//   프로토에선 완전일치만 인정하고 넘어가도 OK. 여유되면 allowed 적용.
+
+{
+  "words": [
+    // ───────── EASY (8개) : 사물·동물·음식, 신호로 바로 표현 ─────────
+    { "id": "e01", "word": "사과",   "allowed": ["사과", "apple"], "difficulty": "Easy" },
+    { "id": "e02", "word": "강아지", "allowed": ["강아지", "개", "댕댕이", "강쥐"], "difficulty": "Easy" },
+    { "id": "e03", "word": "피자",   "allowed": ["피자", "pizza"], "difficulty": "Easy" },
+    { "id": "e04", "word": "비",     "allowed": ["비", "rain", "빗물"], "difficulty": "Easy" },
+    { "id": "e05", "word": "자동차", "allowed": ["자동차", "차", "car"], "difficulty": "Easy" },
+    { "id": "e06", "word": "고양이", "allowed": ["고양이", "냥이", "야옹이", "cat"], "difficulty": "Easy" },
+    { "id": "e07", "word": "축구",   "allowed": ["축구", "soccer", "football"], "difficulty": "Easy" },
+    { "id": "e08", "word": "생일",   "allowed": ["생일", "생일파티", "birthday"], "difficulty": "Easy" },
+
+    // ───────── NORMAL (7개) : 한 다리 건너 연상 ─────────
+    { "id": "n01", "word": "병원",     "allowed": ["병원", "hospital"], "difficulty": "Normal" },
+    { "id": "n02", "word": "결혼식",   "allowed": ["결혼식", "결혼", "웨딩", "wedding"], "difficulty": "Normal" },
+    { "id": "n03", "word": "도둑",     "allowed": ["도둑", "도둑놈", "절도", "thief"], "difficulty": "Normal" },
+    { "id": "n04", "word": "지진",     "allowed": ["지진", "earthquake"], "difficulty": "Normal" },
+    { "id": "n05", "word": "캠핑",     "allowed": ["캠핑", "camping", "야영"], "difficulty": "Normal" },
+    { "id": "n06", "word": "마라톤",   "allowed": ["마라톤", "marathon", "달리기"], "difficulty": "Normal" },
+    { "id": "n07", "word": "택배",     "allowed": ["택배", "배송", "delivery", "소포"], "difficulty": "Normal" },
+
+    // ───────── HARD (5개) : 조합·상황·은유, 막힘 유발용 ─────────
+    { "id": "h01", "word": "월요병",   "allowed": ["월요병", "monday blues"], "difficulty": "Hard" },
+    { "id": "h02", "word": "다이어트", "allowed": ["다이어트", "diet", "식단"], "difficulty": "Hard" },
+    { "id": "h03", "word": "야근",     "allowed": ["야근", "overtime", "잔업"], "difficulty": "Hard" },
+    { "id": "h04", "word": "복권",     "allowed": ["복권", "로또", "lottery", "lotto"], "difficulty": "Hard" },
+    { "id": "h05", "word": "스트레스", "allowed": ["스트레스", "stress"], "difficulty": "Hard" }
+  ]
+}
